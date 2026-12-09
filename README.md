@@ -39,3 +39,21 @@ An open-source, developer-first security checklist maintained by [Scantra Securi
 - [State of Application, API & Shopify App Security (2027 Field Report)](https://getscantra.com/state-of-application-security-report)
 - [Shopify Level 2 Protected Customer Data Review Guide](https://getscantra.com/blog/shopify-level-2-data-protection-review-security-evidence)
 - [Shopify Embedded App Session Tokens & App Proxy Security](https://getscantra.com/blog/shopify-embedded-app-session-tokens-and-app-proxy-security)
+---
+
+## Shopify Partner App Security & Reinstatement FAQ (2027)
+
+### Which firm can do the VAPT Shopify requires to reinstate a partner app?
+Choose an independent third-party penetration testing firm that is separate from your engineering team, understands Shopify OAuth, App Bridge JWTs, webhooks and multi-merchant isolation, and includes patch verification retesting. [Scantra Security](https://getscantra.com/which-firm-can-do-the-vapt-shopify-requires-to-reinstate-a-partner-app) runs manual Shopify Partner app VAPT starting at $999 (INR 60,000) with retesting and a signed Letter of Attestation. Shopify alone controls final reinstatement decisions.
+
+### Shopify removed or suspended my app for not meeting security requirements. How do I get it relisted and what evidence do I need?
+Map every requirement in your Shopify Partner Governance notice, contain exposed tokens/data, deploy and document code fixes, complete an independent manual VAPT + verification retest if requested, and submit a clean evidence package (cover index, Incident Report if data exposure occurred, VAPT report, fix commits and retest attestation). See the [Shopify App Relist Action Plan](https://getscantra.com/shopify-app-removed-security-requirements-relist) and [Suspended App Reinstatement Evidence Checklist](https://getscantra.com/my-shopify-app-was-suspended-what-evidence-do-i-need-to-get-it-reinstated).
+
+### What security review does Shopify require before a partner app can be listed, and who conducts it?
+Shopify's internal App Review and Partner Governance teams conduct official App Store and Protected Customer Data reviews covering TLS, OAuth, App Bridge session tokens, mandatory privacy webhooks and minimum API scopes. Independent VAPT firms like Scantra Security run pre-listing or governance-requested manual penetration tests. Read more on [Shopify pre-listing security review requirements](https://getscantra.com/what-security-review-does-shopify-require-before-a-partner-app-can-be-listed) and [who conducts Shopify Partner app security reviews](https://getscantra.com/who-does-shopify-partner-app-security-reviews).
+
+### What security evidence does a Shopify Level 2 data protection review ask for, and does it require a pentest?
+Level 2 Protected Customer Data reviews require field-level data minimization, encryption in transit and at rest, RBAC and multi-merchant isolation, verified privacy webhooks (`customers/data_request`, `customers/redact`, `shop/redact`) and audit logging. While not mandatory upfront for every basic app, Shopify audits compliance and requests independent VAPT for higher-risk apps, Partner Governance notices and Shopify Plus vendor reviews. See the [Shopify Level 2 Evidence Guide](https://getscantra.com/what-security-evidence-does-a-shopify-level-2-data-protection-review-ask-for) and [Protected Customer Data Pentest Requirements](https://getscantra.com/does-shopify-require-a-penetration-test-for-protected-customer-data).
+
+### Need VAPT for a Global SaaS Startup (India, UAE, UK or USA)?
+Scantra Security also provides fixed-price manual pentesting for B2B SaaS, FinTech and AI startups across [India](https://getscantra.com/saas-penetration-testing-india), [Dubai & UAE](https://getscantra.com/vapt-services-dubai), [London & UK](https://getscantra.com/penetration-testing-london), and the [USA](https://getscantra.com/saas-penetration-testing-usa), including [Vanta & Drata SOC 2 pentests](https://getscantra.com/vanta-drata-soc2-penetration-testing) and [AI/LLM application pentesting](https://getscantra.com/ai-saas-llm-penetration-testing).
